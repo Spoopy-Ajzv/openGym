@@ -3161,7 +3161,7 @@ export default {
   "Pointing at: {0}": "Señalando: {0}",
   "Practice run": "Sesión de práctica",
   "Programmes and sharing": "Programas y compartir",
-  "Programmes, starter plans and sharing a plan with a friend live behind this button.": "Programas, planes de inicio y compartir un plan con un amigo están detrás de este botón.",
+  "Programmes, starter plans, Generate routine (a plan built from your equipment, no internet) and sharing a plan with a friend live behind this button.": "Programas, planes de inicio, Generar rutina (un plan armado con tu equipo, sin internet) y compartir un plan con un amigo están detrás de este botón.",
   "Records": "Récords",
   "Schedule says when, Routines says what. Build your own or grab a starter plan.": "Horario dice cuándo, Rutinas dice qué. Crea las tuyas o coge un plan de inicio.",
   "Search thousands of exercises in your language. Star your favourites and they float to the top.": "Miles de ejercicios en tu idioma. Marca tus favoritos con estrella y suben arriba.",
